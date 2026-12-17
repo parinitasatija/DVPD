@@ -1,7 +1,7 @@
 
 import pandas as pd
 
-df = pd.read_csv(r"C:\Users\Amanjot  Kaur\Downloads\archive.zip")
+df = pd.read_csv(r"C:\Users\Parinita\Downloads\archive.zip")
 
 print("First 5 records:")
 print(df.head())
