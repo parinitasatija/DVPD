@@ -1,6 +1,6 @@
 import pandas as pd;
 import matplotlib.pyplot as plt
-df=pd.read_csv(r"C:\Users\Amanjot  Kaur\Downloads\archive (1).zip")
+df=pd.read_csv(r"C:\Users\Parinita\Downloads\archive (1).zip")
 
 data=df[["Gender","Age","Annual Income (k$)","Spending Score (1-100)"]]
 print(data.head())
